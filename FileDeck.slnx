@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FileDeck.Tests/FileDeck.Tests.csproj" />
+  <Project Path="FileDeck/FileDeck.csproj" />
+</Solution>
