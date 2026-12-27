@@ -50,6 +50,10 @@ FileDeck is a file manager with what File Explorer lacks: tabs that stay in orde
 
 FileDeck keeps itself up to date from this page's releases (**Settings › System**, on by default): when it starts, and once a day while it is open, it looks for the latest release and installs it. A new version that fails to start is swapped back for the one before. After an update the **release notes** show what changed, once (*Don't show again* turns that off; Settings shows them any time). [Report a bug, request a feature, or share a thought](https://github.com/athathin/FileDeck/issues/new/choose).
 
+## Removing it
+
+Use **Settings › System › Uninstall FileDeck…**, or AppDeck. Don't just delete the file while **Open them in FileDeck and not in File Explorer** is on: Windows would go on sending folders to a program that is gone, and they wouldn't open. If that happened, put FileDeck.exe back in any folder, start it once, and turn the switch off.
+
 ## Build from source
 
 With the [.NET 10 SDK](https://dotnet.microsoft.com/download):
